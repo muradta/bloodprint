@@ -4,23 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bloodprint</title>
-<meta name="description" content="Bloodprint is a free Windows game with a story mode and online matches.">
+<meta name="description" content="Bloodprint is a free Windows game with a story mode and 5 against 5 online matches in an Iraqi city.">
+<meta property="og:title" content="Bloodprint">
+<meta property="og:description" content="A free Windows game: a story to play alone, and 5 against 5 online matches in an Iraqi city.">
+<meta property="og:image" content="https://muradta.github.io/bloodprint/ziggurat.jpg">
+<link rel="icon" href="icon.png">
 <style>
-body{margin:0;background:#071019;color:#e8f4fb;font:18px/1.6 system-ui,sans-serif}
-main{max-width:680px;margin:0 auto;padding:12vh 24px 48px}
-h1{font-size:52px;line-height:1.1;margin:0 0 16px}
-a{color:#7fd4ff}
-.get{display:inline-block;margin:16px 0 32px;padding:12px 24px;background:#7fd4ff;color:#071019;border-radius:6px;font-weight:600;text-decoration:none}
-footer{margin-top:48px;font-size:16px}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#120b0a;color:#f3e9e2;font:18px/1.6 Bahnschrift,"Segoe UI",system-ui,sans-serif}
+a{color:#f0b27a}
+:focus-visible{outline:3px solid #f0b27a;outline-offset:3px}
+.top{min-height:min(88vh,820px);display:flex;align-items:end;background:linear-gradient(to top,#120b0a 4%,rgba(18,11,10,.72) 38%,rgba(18,11,10,0) 75%),url(ziggurat.jpg) center 35%/cover}
+.in{width:100%;max-width:1080px;margin:0 auto;padding:0 24px}
+.top .in{padding-bottom:56px}
+h1{font-size:clamp(52px,11vw,120px);line-height:.95;letter-spacing:-.02em;margin:0 0 20px}
+.top p{max-width:34em;font-size:20px;margin:0 0 28px}
+.get{display:inline-block;padding:14px 28px;background:#b3201f;color:#fff;font-weight:600;text-decoration:none;border-radius:4px}
+.get:hover{background:#cf2b29}
+.note{font-size:16px;color:#c9b5a9;margin-left:16px}
+section{padding:56px 0 0}
+h2{font-size:30px;line-height:1.2;margin:0 0 12px}
+section p{max-width:38em;margin:0 0 16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.two.turn>img{order:2}
+img{display:block;width:100%;height:auto;border-radius:4px}
+ul{max-width:38em;padding-left:20px;margin:0}
+li{margin:6px 0}
+footer{margin-top:80px;padding:28px 0;border-top:1px solid #3a2521;font-size:16px}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:20px}.two.turn>img{order:0}.note{display:block;margin:12px 0 0}}
 </style>
 </head>
 <body>
-<main>
+<div class="top"><div class="in">
 <h1>Bloodprint</h1>
-<p>Bloodprint is a free game for Windows. Play the story on your own, or join other players in online matches.</p>
-<a class="get" href="https://muradta.itch.io/bloodprint">Download on itch.io</a>
+<p>Fight 5 against 5 among the ziggurat, the winged bulls and the streets of an Iraqi city, or play the story of one family on your own.</p>
+<a class="get" href="https://muradta.itch.io/bloodprint">Download for Windows</a><span class="note">Free, on itch.io</span>
+</div></div>
+<main class="in">
+<section class="two">
+<img src="crossing.jpg" width="1000" height="562" alt="A wet street crossing with palm trees, a tower and shipping containers" loading="lazy">
+<div><h2>Blood Extraction, online</h2>
+<p>Every death costs your team a respawn. Take blood from the fallen, use it to crack code machines, and win your respawns back. Or sabotage their base and finish them before it recovers.</p>
+<p>Join a public room, or open a private one and give your friends the code.</p></div>
+</section>
+<section class="two turn">
+<img src="lamassu.jpg" width="1000" height="562" alt="Two stone winged bulls on an open square" loading="lazy">
+<div><h2>A story to play alone</h2>
+<p>Play as the child, the mother or the father. The story needs no account.</p></div>
+</section>
+<section class="two">
+<img src="weapons.jpg" width="1000" height="562" alt="Rifles and shotguns in different weapon skins" loading="lazy">
+<div><h2>Coins</h2>
+<p>Coins buy weapon skins, medals and cards for private rooms. They change how you look, not how well you shoot.</p>
+<ul>
+<li>Finish an online match and get 1 Gold coin, once every 24 hours.</li>
+<li>Have a coin code? In the game, open Store, then Get coins, and type it in. A code works once.</li>
+</ul></div>
+</section>
+<section>
 <h2>Signing in</h2>
-<p>The story needs no account. Online play asks you to sign in, with a code sent to your email or with your Google account. Bloodprint uses your Google name and email address only to make your player account and sign you in.</p>
+<p>Online play asks you to sign in, with a code sent to your email or with your Google account. Bloodprint uses your Google name and email address only to make your player account and sign you in.</p>
+</section>
 <footer><a href="privacy.html">Privacy policy</a> &middot; <a href="https://github.com/muradta/bloodprint/issues">Contact</a></footer>
 </main>
 </body>

@@ -30,10 +30,18 @@ li{margin:8px 0}
 <p>We use this only to sign you in and run your player account. The game keeps you signed in with a file on your computer. Signing out in the game deletes that file.</p>
 
 <h2>Coins and the store</h2>
-<p>We save how many coins you have, what you got in the store, and the private rooms you open with a card.</p>
+<p>We save how many coins you have and how you got them, what you got in the store, and the private rooms you open with a card. When you use a coin code, we save which code you used and when. When you type wrong codes, we count them to stop guessing.</p>
 
 <h2>Statistics and achievements</h2>
 <p>While you are signed in, the game sends our server what you do in online matches and in story: how long you played, matches won, lost and left, kills, deaths, shots, hits and headshots for each weapon, blood samples, cracked codes and sabotages. We add them up in your account and use them for achievements and to find cheating. If there is no connection, the game keeps them on your computer and sends them later. If you play story without signing in, no statistics are sent.</p>
+
+<h2>Fair play</h2>
+<ul>
+<li><b>Joining a room:</b> the game asks our server for a one-time ticket for that room, with the game's version and a fingerprint of the game's own files. The host's game uses the ticket to check your account, and gets your player name and friend code.</li>
+<li><b>Matches:</b> we save who played in a match, when, and what each player's game says about the result and the scores, so that nobody can make up a result.</li>
+<li><b>Reports:</b> when a player's game does something that isn't possible, the other players' games can report it. We save who, what, when and who reported it. If many players report the same person, the server can ban them from online play for 3 days.</li>
+<li><b>On your computer:</b> the game checks its own folder and its own running code for cheats, and whether its clock runs too fast. It doesn't look at your other files or programs. If it finds something, online play stays off until you start the game again. We don't send what it found to our server.</li>
+</ul>
 
 <h2>Friends, messages and invites</h2>
 <ul>
@@ -44,7 +52,7 @@ li{margin:8px 0}
 </ul>
 
 <h2>The game team</h2>
-<p>People we choose can use a private website to look after the game. Depending on their role, they can see player names, friend codes, when a player was last in the game, what they are doing now, their coins and what they own, their statistics and the open rooms. Those we allow can also see the email address of an account. Nobody on that website can read messages. They can ban a player from online play, change a name, give or take coins and close a room. We save bans with their reason, and a record of what the team did.</p>
+<p>People we choose can use a private website to look after the game. Depending on their role, they can see player names, friend codes, cheating reports, used coin codes, when a player was last in the game, what they are doing now, their coins and what they own, their statistics and the open rooms. Those we allow can also see the email address of an account. Nobody on that website can read messages. They can ban a player from online play, change a name, give or take coins and close a room. We save bans with their reason, and a record of what the team did.</p>
 
 <h2>Counting players</h2>
 <p>When the game is running, in story mode too, it tells our server that it is being played. It sends a random number made on your computer, the part of the game you are in (menu, story or online), and the game's version. We save these with the dates you played. We use them only to count players, and we don't link them to your account.</p>
@@ -54,7 +62,7 @@ li{margin:8px 0}
 
 <h2>Services we use</h2>
 <ul>
-<li><b>Supabase</b> stores the accounts, coins, purchases, statistics, friends, messages, invites and the player count, on servers in Frankfurt, Germany.</li>
+<li><b>Supabase</b> stores the accounts, coins, purchases, matches, cheating reports, statistics, friends, messages, invites and the player count, on servers in Frankfurt, Germany.</li>
 <li><b>Brevo</b> sends the emails with sign-in codes.</li>
 <li><b>Google</b> handles signing in with Google.</li>
 <li><b>Unity</b> connects players in online matches and parties, and carries their voices.</li>
